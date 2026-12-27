@@ -17,23 +17,23 @@ Systems, small models & autonomous software. Independent mechanistic ML research
 ## Selected work
 
 **[luce-cli](https://github.com/adityachauhan0/luce-cli)** · Rust
-A library, reading room, and writing desk in your terminal. Opens EPUB, PDF, Kindle, local-OCR scans, and web articles; ships 1,557 free Standard Ebooks classics offline; exposes every action as a scriptable JSON CLI and Lua/JS plugin API.
-
-**[explore-index](https://github.com/adityachauhan0/explore-index)** · Agent Skill
-Stops AI coding agents from re-exploring an already-mapped codebase. Cut provider-billed token usage by **39.9%** across 31 live runs (p = 0.0005) with zero accuracy loss.
+A library, reading room, and writing desk in your terminal. Opens EPUB, PDF, Kindle, local-OCR scans, and web articles; ships 1,557 free Standard Ebooks classics offline with painted cover art; exposes every action as a scriptable JSON CLI and Lua/JS plugin API.
 
 **[DragonTail](https://github.com/adityachauhan0/DragonTail)** · macOS
 See and control every machine on your tailnet from one Mac app. [dragontail.site](https://dragontail.site)
 
-**[deckdown](https://github.com/adityachauhan0/deckdown)** · JavaScript
-A Markdown presentation engine for AI agents. Decks render locally to PDF, PNG, and PPTX with no hosted service in the loop.
-
 **[Yuzu](https://github.com/adityachauhan0/yuzu)** · Swift
 A local AI agent for macOS running on-device through [uzu](https://github.com/trymirai/uzu). Connects to Slack, GitHub, Notion, and any MCP server, learning workflows from skill files. [Site](https://adityachauhan0.github.io/yuzu)
+
+**[Growia CRM](https://growiacrm.com)** · Ceyral
+Multi-tenant SaaS CRM for real-estate teams (web, mobile, 140+ command agent-operable CLI, and autonomous fine-tuned support/PR agents). Founding Engineer.
+
+**[deckdown](https://github.com/adityachauhan0/deckdown)** · JavaScript
+A Markdown presentation engine for AI agents. Decks render locally to PDF, PNG, and PPTX with no hosted service in the loop.
 
 **[Laya](https://github.com/adityachauhan0/laya-computer-use)** · Python
 A computer-use MCP for macOS. Accessibility builds the action table, an MLX model picks one, and the host types it after you approve.
 
 ## Before that
 
-Systems work from scratch: a [64-bit Rust microkernel](https://github.com/adityachauhan0/rust_os), a [stack VM and language](https://github.com/adityachauhan0/hyle) with its own garbage collector, and a [BitTorrent client](https://github.com/adityachauhan0/go-torrent) in Go. Also founder of Ceyral Tech ([Growia CRM](https://growiacrm.com)).
+Systems work from scratch: a [64-bit Rust microkernel](https://github.com/adityachauhan0/rust_os), a [stack VM and language](https://github.com/adityachauhan0/hyle) with its own garbage collector, and a [BitTorrent client](https://github.com/adityachauhan0/go-torrent) in Go.
